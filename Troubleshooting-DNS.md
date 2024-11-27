@@ -1,0 +1,15 @@
+
+# Situation 1
+## Identification du problème
+Tout d'abord j'initialise GNS3 en lancant les serveurs DNS et DHCP, ensuite j'essaie de ping www.google.com ainsi que www.woodytoys.lab sur un des clients.
+Je remarque que je n'arrive pas à ping les 2. J'essaie aussi de dig www.google.com et de dig -x 192.168.0.3, dans les 2 cas je ne reçoit pas de réponse.
+
+## Collecte des symptômes
+Tout d'abord je fais un named-checkconf et un named-checkzone sur le soa et sur le resolver. Je remarque une erreur sur le resolver quand je fais un named-checkconf. 
+
+## Description du problème 
+L'adresse ip n'est pas la bonne dans le fichier named.conf du resolver. En effet comme on peut voir sur le screenshot ci-dessous la mauvaise adresse ip a été encodé si qui engendre un problème de connexion au réseau initialement souhaité.
+il manque aussi le forward only dans les zones du resolver.
+
+## Proposition de solution 
+Il faut juste rectifier l'adresse ip et rajouter le forward only dans les zones du resolver. Suite à ce changement je peux ping www.google.com ainsi que woodytoys.lab
