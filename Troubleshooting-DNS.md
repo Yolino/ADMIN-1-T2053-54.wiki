@@ -24,3 +24,7 @@ Il faut juste rectifier l'adresse ip et rajouter le forward only dans les zones 
 
 
 # Situation 2
+## Identification du problème
+## Collecte des symptômes
+## Description du problème
+## Proposition de solution 
