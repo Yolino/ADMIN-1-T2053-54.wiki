@@ -4,8 +4,12 @@
 Tout d'abord j'initialise GNS3 en lancant les serveurs DNS et DHCP, ensuite j'essaie de ping www.google.com ainsi que www.woodytoys.lab sur un des clients.
 Je remarque que je n'arrive pas à ping les 2. J'essaie aussi de dig www.google.com et de dig -x 192.168.0.3, dans les 2 cas je ne reçoit pas de réponse.
 
+![Screen 1](https://github.com/user-attachments/assets/fe6afbb1-2b42-4190-8e11-d031e0dffeea)
+
 ## Collecte des symptômes
 Tout d'abord je fais un named-checkconf et un named-checkzone sur le soa et sur le resolver. Je remarque une erreur sur le resolver quand je fais un named-checkconf. 
+
+![Screen 2](https://github.com/user-attachments/assets/a912f62a-6810-4d74-adcd-4cc571d1da98)
 
 ## Description du problème 
 L'adresse ip n'est pas la bonne dans le fichier named.conf du resolver. En effet comme on peut voir sur le screenshot ci-dessous la mauvaise adresse ip a été encodé si qui engendre un problème de connexion au réseau initialement souhaité.
