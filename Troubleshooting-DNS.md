@@ -20,3 +20,7 @@ il manque aussi le forward only dans les zones du resolver.
 ## Proposition de solution 
 Il faut juste rectifier l'adresse ip et rajouter le forward only dans les zones du resolver. Suite à ce changement je peux ping www.google.com ainsi que www.woodytoys.lab
 
+![Screen 4](https://github.com/user-attachments/assets/729f25cc-4918-4ca8-82fc-b5b8705d7771)
+
+
+# Situation 2
