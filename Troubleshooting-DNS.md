@@ -51,6 +51,23 @@ Après la modification le problème est résolu.
 
 # Situation 3
 ## Identification du problème
+Tout d'abord j'initialise GNS3 en lancant les serveurs DNS et DHCP, ensuite j'essaie de ping www.google.com ainsi que www.woodytoys.lab sur un des clients.
+Je remarque que je n'arrive pas à ping woodytoys
+
+![Screen 11](https://github.com/user-attachments/assets/60e6a52d-1e99-4f73-be55-61bcb18fb031)
+
 ## Collecte des symptômes
+Vu que je n'arrive pas à ping woodytoys, je fais un dig www.woodytoys.lab 
+Je remarque qu'il le dig me renvoit un root et non l'adresse ip ducoup j'imagine que le name.conf du resolver n'est pas bon 
+
+![Screen 12](https://github.com/user-attachments/assets/c8c70ec8-cd42-46f1-85f3-0c710d97fb74)
+
 ## Description du problème
+En regardant le ficher de configuration je remarque que les zones ne sont pas initialisé.
+
+![Screen 13](https://github.com/user-attachments/assets/7ccf058b-4526-469b-8fbe-bbc3f09e2752)
+
 ## Proposition de solution 
+Je rajoute les zones dans le fichier config du resolver
+
+![Screen 14](https://github.com/user-attachments/assets/ae3405c5-610e-4053-805e-b29657c7a118)
