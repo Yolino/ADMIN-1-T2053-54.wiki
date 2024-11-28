@@ -25,10 +25,15 @@ Il faut juste rectifier l'adresse ip et rajouter le forward only dans les zones 
 
 # Situation 2
 ## Identification du problème
+Tout d'abord j'initialise GNS3 en lancant les serveurs DNS et DHCP, ensuite j'essaie de ping www.google.com ainsi que www.woodytoys.lab sur un des clients.
+Je remarque que je n'arrive pas à ping woodytoys
 
+![Screen 5](https://github.com/user-attachments/assets/cf6a1353-8404-413f-bedc-ba5090fdde60)
 
 ## Collecte des symptômes
+Vu que je n'arrive pas à ping www.woodytoys.lab j'essaie de faire une analyse wireshark entre le switch et le resolver 
 
+![Screen 6](https://github.com/user-attachments/assets/326da9e7-503f-46ba-bd55-c51d08faff18)
 
 ## Description du problème
 
