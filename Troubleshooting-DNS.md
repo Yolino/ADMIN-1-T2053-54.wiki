@@ -68,7 +68,7 @@ En regardant le ficher de configuration je remarque que les zones ne sont pas in
 ![Screen 13](https://github.com/user-attachments/assets/7ccf058b-4526-469b-8fbe-bbc3f09e2752)
 
 ## Proposition de solution 
-Je rajoute les zones dans le fichier config du resolver
+Je rajoute les zones dans le fichier config du resolver. Quand ceci est fait je ping www.woodytoys.lab et je vérifie que ça fonctionne bien.
 
 ![Screen 14](https://github.com/user-attachments/assets/ae3405c5-610e-4053-805e-b29657c7a118)
 
