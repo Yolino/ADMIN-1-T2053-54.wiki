@@ -71,3 +71,5 @@ En regardant le ficher de configuration je remarque que les zones ne sont pas in
 Je rajoute les zones dans le fichier config du resolver
 
 ![Screen 14](https://github.com/user-attachments/assets/ae3405c5-610e-4053-805e-b29657c7a118)
+
+![Screen 15](https://github.com/user-attachments/assets/c76e2057-1a28-4ac6-a04e-7dcc6e00aadf)
