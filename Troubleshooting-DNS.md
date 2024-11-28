@@ -15,5 +15,8 @@ Tout d'abord je fais un named-checkconf et un named-checkzone sur le soa et sur 
 L'adresse ip n'est pas la bonne dans le fichier named.conf du resolver. En effet comme on peut voir sur le screenshot ci-dessous la mauvaise adresse ip a été encodé si qui engendre un problème de connexion au réseau initialement souhaité.
 il manque aussi le forward only dans les zones du resolver.
 
+![Screen 3](https://github.com/user-attachments/assets/efd7cb86-9350-4db8-ac9a-2a517c32b63b)
+
 ## Proposition de solution 
 Il faut juste rectifier l'adresse ip et rajouter le forward only dans les zones du resolver. Suite à ce changement je peux ping www.google.com ainsi que woodytoys.lab
+
