@@ -31,11 +31,25 @@ Je remarque que je n'arrive pas à ping woodytoys
 ![Screen 5](https://github.com/user-attachments/assets/cf6a1353-8404-413f-bedc-ba5090fdde60)
 
 ## Collecte des symptômes
-Vu que je n'arrive pas à ping www.woodytoys.lab j'essaie de faire une analyse wireshark entre le switch et le resolver 
+Vu que je n'arrive pas à ping www.woodytoys.lab j'essaie de faire une analyse wireshark entre le switch et le resolver. Je remarque que le port qu'il cherche n'est pas accessible. Je fais ducoup un netstat -putln sur le SOA et je remarque que qu'il écoute sur 127.0.0.1  
 
-![Screen 6](https://github.com/user-attachments/assets/326da9e7-503f-46ba-bd55-c51d08faff18)
+![Screen 6](https://github.com/user-attachments/assets/1b88f17e-fe7a-4522-a958-e8c2416579c8)
+![Screen 7](https://github.com/user-attachments/assets/cad38171-12bd-48f0-a129-e4f68ba78c3e)
 
 ## Description du problème
+Le problème ici c'est que dans le fichier configuration il listen-on que sur 127.0.0.1. (Il écoute sur l'adresse loopback)
 
+![Screen 8](https://github.com/user-attachments/assets/14a230af-10e6-4425-a9dc-e18405e91338)
 
+## Proposition de solution 
+On doit simplement remplacer l'adresse du loopback par any; pour qu'il puisse écouter partout.
+Après la modification le problème est résolu.
+![Screen 9](https://github.com/user-
+![Screen 10](https://github.com/user-attachments/assets/4131e7c4-47aa-436b-a4c9-a49f7453f9a6)
+attachments/assets/be35a8da-3c1c-43a3-bc02-fe6950f78307)
+
+# Situation 3
+## Identification du problème
+## Collecte des symptômes
+## Description du problème
 ## Proposition de solution 
