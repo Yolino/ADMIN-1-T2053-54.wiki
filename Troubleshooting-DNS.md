@@ -44,6 +44,7 @@ Le problème ici c'est que dans le fichier configuration il listen-on que sur 12
 ## Proposition de solution 
 On doit simplement remplacer l'adresse du loopback par any; pour qu'il puisse écouter partout.
 Après la modification le problème est résolu.
+
 ![Screen 9](https://github.com/user-attachments/assets/be35a8da-3c1c-43a3-bc02-fe6950f78307)
 ![Screen 10](https://github.com/user-attachments/assets/4131e7c4-47aa-436b-a4c9-a49f7453f9a6)
 
