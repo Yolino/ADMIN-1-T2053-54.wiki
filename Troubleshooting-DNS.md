@@ -1,7 +1,7 @@
 
 # Situation 1
 ## Identification du problème
-Tout d'abord j'initialise GNS3 en lancant les serveurs DNS et DHCP, ensuite j'essaie de ping www.google.com ainsi que www.woodytoys.lab sur un des clients.
+Tout d'abord j'initialise GNS3 en lancant les serveurs DNS et DHCP, ensuite j'essaie de ping www.google.com ainsi que www.woodytoys.lab sur une des machines clients.
 Je remarque que je n'arrive pas à ping les 2. J'essaie aussi de dig www.google.com et de dig -x 192.168.0.3, dans les 2 cas je ne reçoit pas de réponse.
 
 ![Screen 1](https://github.com/user-attachments/assets/fe6afbb1-2b42-4190-8e11-d031e0dffeea)
