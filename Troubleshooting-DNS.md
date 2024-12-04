@@ -1,3 +1,7 @@
+Tiago Carmo Silveirinha
+HE202353
+2TL2
+
 
 # Situation 1
 ## Identification du problème
