@@ -63,16 +63,16 @@ Je remarque que je n'arrive pas à ping woodytoys
 
 ## Collecte des symptômes
 Vu que je n'arrive pas à ping woodytoys, je fais un dig www.woodytoys.lab 
-Je remarque qu'il le dig me renvoit un root et non l'adresse ip ducoup j'imagine que le name.conf du resolver n'est pas bon 
+Je remarque que le dig me renvoit un root et non l'adresse ip.
 
 ![Screen 12](https://github.com/user-attachments/assets/c8c70ec8-cd42-46f1-85f3-0c710d97fb74)
 
-Je réalise une empreinte wireshark entre le switch et le résolveur et je remarque que le résolveur ne connais pas www.woodytoys.lab.
+Je réalise alors une empreinte wireshark entre le switch et le résolveur et je remarque que le résolveur ne connais pas www.woodytoys.lab.
 
 ![Screen 16](https://github.com/user-attachments/assets/505c85e8-8050-4ec4-9be7-dc2d5e26a7e2)
 
 ## Description du problème
-Grâce à l'information du dig je regarde le fichier de configuration pour constater le pourquoi il me renvoit un root et non l'adresse ip.
+Grâce à l'information du dig et la trace wireshark, je regarde le fichier de configuration afin de comprendre pourquoi il me renvoit un root et non l'adresse ip.
 Je remarque alors que les zones ne sont pas initialisé.
 
 ![Screen 13](https://github.com/user-attachments/assets/7ccf058b-4526-469b-8fbe-bbc3f09e2752)
