@@ -8,7 +8,7 @@ Je remarque que je n'arrive pas à ping les 2.
 ![Screen 1](https://github.com/user-attachments/assets/fe6afbb1-2b42-4190-8e11-d031e0dffeea)
 
 ## Collecte des symptômes
-J'essaie de dig www.google.com et de dig -x 192.168.0.3, je remarque un problème venant de la récursion. Je vais ducoup chercher d'autre information du coté du résolver.
+J'essaie de dig www.google.com, je remarque un problème venant de la récursion. Je vais ducoup chercher d'autre information du coté du résolver.
 
 ![Screen 17](https://github.com/user-attachments/assets/a03eb19f-0c3f-4679-b5c3-acfcaa7fd005)
 
